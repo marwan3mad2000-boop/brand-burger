@@ -1,0 +1,5 @@
+node_modules/
+dist/
+data/gamr.db
+data/gamr.db-*
+.DS_Store
